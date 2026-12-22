@@ -1,20 +1,22 @@
-### Hi, I'm Akanksha Bidlan 👋
+##### Hi, I'm Akanksha Bidlan 👋
 
-I'm an aspiring Computer Science undergraduate focused on understanding how software and computer systems work from first principles—starting with **C++** and foundational computing concepts.
+I am a Computer Science undergraduate learning the fundamentals of computing and programming from first principles. 
 
-- 💻 **Currently studying:** C++ programming, program structure, and core Computer Science fundamentals
-- 🧠 **Learning approach:** Focusing on conceptual clarity, reading documentation/textbooks, and writing clean code rather than memorizing syntax
-- 📂 **What you'll find here:** Standalone `.cpp` practice programs organized by topic as I progress from basics toward data structures and small CLI utilities
+I am not an expert and I'm not building big software projects—I'm a curious student working through resources, experimenting, and studying consistently every day.
 
 ---
 
-### 📌 Current Repositories
-- **[`cpp-practice`](https://github.com/akanksha-bidlan/cpp-practice)** — Modular C++ exercises covering standard I/O, data types, control flow, and functions *(updating as I learn)*
-- **[`cs-fundamentals`](https://github.com/akanksha-bidlan/cs-fundamentals)** — Concise study notes from my Computer Science textbook on computer architecture, data representation, and core computing concepts
+### 📖 How I'm Learning Right Now
+- **C++ Learning:** Following an online PDF textbook step-by-step. I'm studying it consistently day by day, typing out examples, and experimenting with tiny scripts to see how code actually works.
+- **CS Fundamentals:** Reading, taking down notes, and diving into how computer systems function. I have a lot of curiosity—which means I frequently find myself wandering down fascinating rabbit holes that drag me off-topic, but that's how I explore!
+- **The Philosophy:** Not aiming for perfection, just consistent effort and genuine curiosity to see where it leads.
 
 ---
 
-### 🎯 Next Milestones
-- Complete foundational C++ (control flow, functions, arrays, pointers, and memory basics)
-- Build small command-line problem-solving programs
-- Explore core data structures and algorithms
+### 📂 My Learning Spaces
+- **[`cpp-practice`](https://github.com/akanksha-bidlan/cpp-practice)** — Textbook exercises, tiny snippets, and code practice as I work through my C++ PDF.
+- **[`cs-fundamentals`](https://github.com/akanksha-bidlan/cs-fundamentals)** — Notes, questions, and exploration from my computer science readings.
+
+---
+
+*Learning consistently day by day, staying curious, and seeing where it takes me.* ✨
